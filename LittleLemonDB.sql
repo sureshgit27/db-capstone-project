@@ -201,7 +201,7 @@ CREATE TABLE `orders` (
   CONSTRAINT `fk_orders_booking` FOREIGN KEY (`BookingID`) REFERENCES `bookings` (`BookingID`),
   CONSTRAINT `fk_orders_customer` FOREIGN KEY (`CustomerID`) REFERENCES `customers` (`CustomerID`),
   CONSTRAINT `fk_orders_staff` FOREIGN KEY (`StaffID`) REFERENCES `staff` (`StaffID`)
-) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb3;
+) ENGINE=InnoDB AUTO_INCREMENT=14 DEFAULT CHARSET=utf8mb3;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -281,4 +281,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2027-01-01 16:59:16
+-- Dump completed on 2027-01-01 19:09:42
